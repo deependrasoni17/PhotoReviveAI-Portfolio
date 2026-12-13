@@ -1,0 +1,36 @@
+# Private model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+/checkpoints/
+/app/model_weights/*
+!/app/model_weights/manifest.json
+
+# Raw and processed datasets
+/data/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+
+# Temporary files
+*.backup
+*_backup.py
+*.before_*
+*.log
+/logs/
+.vscode/

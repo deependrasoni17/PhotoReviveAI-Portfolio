@@ -1,0 +1,22 @@
+{
+    "colorization": {
+        "model": "E4_ResNetUNet",
+        "experiment": "colorization_resnet_E4",
+        "best_epoch": 32
+    },
+    "denoising": {
+        "model": "D2_UNet",
+        "experiment": "denoising_unet_D2",
+        "best_epoch": 80
+    },
+    "deblurring": {
+        "model": "B2_UNet",
+        "experiment": "deblurring_unet_B2",
+        "best_epoch": 59
+    },
+    "super_resolution": {
+        "model": "S2_ESPCN",
+        "experiment": "super_resolution_espcn_S2",
+        "best_epoch": 54
+    }
+}

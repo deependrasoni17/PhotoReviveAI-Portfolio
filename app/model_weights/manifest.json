@@ -1,0 +1,30 @@
+{
+    "colorization": {
+        "model": "E4_ResNetUNet",
+        "checkpoint_epoch": 32,
+        "filename": "colorization.pt",
+        "parameters": 14327106,
+        "size_mib": 54.73310565948486
+    },
+    "denoising": {
+        "model": "D2_UNet",
+        "checkpoint_epoch": 80,
+        "filename": "denoising.pt",
+        "parameters": 1946947,
+        "size_mib": 7.436173439025879
+    },
+    "deblurring": {
+        "model": "B2_UNet",
+        "checkpoint_epoch": 59,
+        "filename": "deblurring.pt",
+        "parameters": 1946947,
+        "size_mib": 7.4362077713012695
+    },
+    "super_resolution": {
+        "model": "S2_ESPCN",
+        "checkpoint_epoch": 54,
+        "filename": "super_resolution.pt",
+        "parameters": 37200,
+        "size_mib": 0.1448373794555664
+    }
+}
